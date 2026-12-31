@@ -1,4 +1,0 @@
-fastapi==0.169.0
-httpx[socks]==0.29.0
-python-dotenv==1.2.5
-uvicorn==0.58.0
