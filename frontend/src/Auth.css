@@ -1,0 +1,146 @@
+.auth-page {
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: 45% 55%;
+  background: white;
+}
+.auth-page aside {
+  padding: 6vh 4vw;
+}
+.auth-page aside:before {
+  top: auto;
+  bottom: 0;
+  width: 100%;
+  height: min(47%, 36vw);
+  background-size: auto 100%;
+  background-position: 65% bottom;
+  mask-image: linear-gradient(0deg, #000 88%, transparent);
+}
+.auth-page aside h2 {
+  margin: min(10vh, 90px) 0 0;
+  font-size: min(5vw, 9vh);
+}
+.auth-card {
+  padding: 48px 6%;
+  width: min(100%, 570px);
+  margin: auto;
+}
+.auth-card:has(.auth-grid) {
+  width: min(100%, 700px);
+}
+.auth-card > .brand {
+  display: none;
+}
+.auth-heading h1 {
+  font-size: clamp(2.1rem, 3.7vw, 3.3rem);
+  font-weight: 510;
+  margin: 10px 0 8px;
+}
+.auth-heading p,
+.auth-switch,
+.guest-info {
+  color: var(--sub);
+}
+.auth-eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.13em;
+  font-weight: 700;
+  color: var(--blue);
+}
+.auth-form fieldset {
+  border: 0;
+  min-width: 0;
+  margin: 24px 0;
+}
+.auth-form label {
+  display: block;
+  font-size: 0.91rem;
+  font-weight: 600;
+  margin: 0 0 7px;
+}
+.auth-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 12px;
+  border: 1px solid var(--outline);
+  background: var(--canvas);
+  border-radius: 8px;
+  min-height: 48px;
+  margin-bottom: 16px;
+  color: var(--sub);
+}
+.auth-input-wrap input,
+.auth-input-wrap select {
+  border: 0;
+  outline: none !important;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  height: 46px;
+}
+.auth-input-wrap:focus-within {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+}
+.auth-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 15px;
+}
+.auth-full-field {
+  grid-column: 1/-1;
+}
+.auth-submit {
+  width: 100%;
+  margin-top: 8px;
+}
+.auth-switch {
+  text-align: center;
+  font-size: 0.94rem;
+}
+.auth-switch button {
+  margin-left: 6px;
+  font-weight: 650;
+  color: var(--blue);
+}
+.auth-error,
+.auth-success,
+.guest-info {
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 0.94rem;
+}
+.auth-error {
+  color: var(--danger);
+  background: var(--pale-red);
+}
+.auth-success {
+  color: var(--success);
+  background: var(--pale-green);
+}
+.guest-info {
+  margin-top: 20px;
+  background: var(--paper);
+}
+.guest-info button {
+  margin-top: 12px;
+}
+@media (max-width: 900px) {
+  .auth-page {
+    display: flex;
+  }
+  .auth-page aside {
+    display: none;
+  }
+  .auth-card > .brand {
+    display: flex;
+    margin-bottom: 40px;
+  }
+}
+@media (max-width: 580px) {
+  .auth-grid {
+    display: block;
+  }
+}

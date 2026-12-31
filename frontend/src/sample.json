@@ -1,0 +1,825 @@
+[
+  {
+    "full_name": "Justin Johnson",
+    "institutions": [
+      "University of Michigan",
+      "Hugging Face",
+      "Meta (United States)",
+      "LG AI Research (South Korea)",
+      "Stanford University"
+    ],
+    "primary_institution": "University of Michigan",
+    "openalex_id": "https://openalex.org/A5018875253",
+    "research_topics": [
+      "Advanced Neural Network Applications",
+      "3D Shape Modeling and Analysis",
+      "Multimodal Machine Learning Applications",
+      "Generative Adversarial Networks and Image Synthesis",
+      "Advanced Vision and Imaging"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "LoGo: Local-Global Rewards for Consistent Long-Horizon Video Generation",
+        "publication_year": 2026
+      },
+      {
+        "title": "Latent Forcing: Reordering the Diffusion Trajectory for Pixel-Space Image Generation",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Jianke Zhu",
+    "institutions": [
+      "Zhejiang University",
+      "Alibaba Group (China)",
+      "National University of Singapore",
+      "Chinese University of Hong Kong",
+      "University of Macau",
+      "ETH Zurich",
+      "Second Affiliated Hospital of Zhejiang University",
+      "Computer Vision Laboratory",
+      "Singapore Management University"
+    ],
+    "primary_institution": "Zhejiang University",
+    "openalex_id": "https://openalex.org/A5062252650",
+    "research_topics": [
+      "Advanced Neural Network Applications",
+      "3D Shape Modeling and Analysis",
+      "Advanced Image and Video Retrieval Techniques",
+      "Image Retrieval and Classification Techniques",
+      "Advanced Vision and Imaging"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "From Foundation VLM to Versatile Driving VLM: A Triplet Incremental Training Approach",
+        "publication_year": 2026
+      },
+      {
+        "title": "PixelThink: Towards Efficient Chain-of-Pixel Reasoning",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Robert Sablatnig",
+    "institutions": [
+      "TU Wien",
+      "University of Vienna"
+    ],
+    "primary_institution": "TU Wien",
+    "openalex_id": "https://openalex.org/A5019162549",
+    "research_topics": [
+      "Image Processing and 3D Reconstruction",
+      "Handwritten Text Recognition Techniques",
+      "3D Surveying and Cultural Heritage",
+      "Advanced Neural Network Applications",
+      "Advanced Image and Video Retrieval Techniques"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "Where to Cut? Adaptive Thresholds for Density-Ratio Few-Shot Segmentation",
+        "publication_year": 2026
+      },
+      {
+        "title": "Grounding Image Composition with Label-Conditioned Visual Evidence",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Horst Bischof",
+    "institutions": [
+      "Graz University of Technology",
+      "University of Vienna",
+      "VRVis GmbH (Austria)",
+      "TU Wien",
+      "University of Ljubljana",
+      "Rochester Institute of Technology",
+      "University of Graz",
+      "Multimedia University",
+      "BioTechMed-Graz",
+      "DIPF | Leibniz Institute for Research and Information in Education",
+      "Technical University of Munich",
+      "Carnegie Mellon University",
+      "Medical University of Vienna",
+      "Fisk University",
+      "BOKU University"
+    ],
+    "primary_institution": "Graz University of Technology",
+    "openalex_id": "https://openalex.org/A5011359067",
+    "research_topics": [
+      "Advanced Neural Network Applications",
+      "Advanced Image and Video Retrieval Techniques",
+      "Advanced Vision and Imaging",
+      "Video Surveillance and Tracking Methods",
+      "Medical Image Segmentation Techniques"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "AI Agenda Austria: Impulse für Gesellschaft, Wirtschaft und Staat",
+        "publication_year": 2026
+      },
+      {
+        "title": "Hierarchical Learning",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Martin Kampel",
+    "institutions": [
+      "TU Wien",
+      "University of Vienna",
+      "Computer Vision Laboratory"
+    ],
+    "primary_institution": "TU Wien",
+    "openalex_id": "https://openalex.org/A5081324708",
+    "research_topics": [
+      "Image Processing and 3D Reconstruction",
+      "Context-Aware Activity Recognition Systems",
+      "Video Surveillance and Tracking Methods",
+      "Advanced Neural Network Applications",
+      "Human Pose and Action Recognition"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "CENTURIA: A Dataset for Handwritten Text Recognition and Key Information Extraction on Archaeological Pottery Records",
+        "publication_year": 2026
+      },
+      {
+        "title": "CENTURIA Fine-Tuned Checkpoints: LoRA-Adapted olmOCR2 and LightOnOCR for Archaeological Pottery Records",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Peter M. Roth",
+    "institutions": [
+      "Webster Vienna Private University",
+      "University of Veterinary Medicine Vienna",
+      "VRVis GmbH (Austria)",
+      "TU Wien",
+      "Graz University of Technology",
+      "Technical University of Munich"
+    ],
+    "primary_institution": "Webster Vienna Private University",
+    "openalex_id": "https://openalex.org/A5014686562",
+    "research_topics": [
+      "Advanced Neural Network Applications",
+      "Video Surveillance and Tracking Methods",
+      "Advanced Image and Video Retrieval Techniques",
+      "Face and Expression Recognition",
+      "Autonomous Vehicle Technology and Safety"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "Robust QR Code Detection in Oblique Aerial Images for Agricultural Field Experiments",
+        "publication_year": 2026
+      },
+      {
+        "title": "Proceedings of the Austrian Symposium on AI, Robotics, and Vision 2026",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Roxane Licandro",
+    "institutions": [
+      "Medical University of Vienna",
+      "Massachusetts General Hospital",
+      "Harvard University",
+      "Athinoula A. Martinos Center for Biomedical Imaging",
+      "TU Wien",
+      "Emory University",
+      "University of Toronto",
+      "The Hospital for Sick Children"
+    ],
+    "primary_institution": "Medical University of Vienna",
+    "openalex_id": "https://openalex.org/A5072873568",
+    "research_topics": [
+      "Medical Image Segmentation Techniques",
+      "Advanced MRI Techniques and Applications",
+      "Fetal and Pediatric Neurological Disorders",
+      "Functional Brain Connectivity Studies",
+      "Brain Tumor Detection and Classification"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "Magnetic Resonance Spectroscopy and Metabolic MRI in Epilepsy: A Systematic Review and Quantitative Synthesis of Neurochemical Biomarkers and Clinical Applications",
+        "publication_year": 2026
+      },
+      {
+        "title": "Cerebral Oxygenation Is Associated with Neurodevelopmental Outcomes in Infants Born Preterm with Intraventricular Hemorrhage",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Mahdi Rad",
+    "institutions": [
+      "Microsoft (United States)",
+      "Graz University of Technology",
+      "Microsoft (Switzerland)"
+    ],
+    "primary_institution": "Microsoft (United States)",
+    "openalex_id": "https://openalex.org/A5000240498",
+    "research_topics": [
+      "Robot Manipulation and Learning",
+      "Advanced Neural Network Applications",
+      "Human Pose and Action Recognition",
+      "Hand Gesture Recognition Systems",
+      "Advanced Image and Video Retrieval Techniques"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "Long Time No See: Benchmarking VLMs for Out-of-Sight Spatiotemporal Reasoning in Egocentric Videos",
+        "publication_year": 2026
+      },
+      {
+        "title": "Space3D-Bench: Spatial 3D Question Answering Benchmark",
+        "publication_year": 2025
+      }
+    ]
+  },
+  {
+    "full_name": "Markus Oberweger",
+    "institutions": [
+      "Graz University of Technology"
+    ],
+    "primary_institution": "Graz University of Technology",
+    "openalex_id": "https://openalex.org/A5079835175",
+    "research_topics": [
+      "Robot Manipulation and Learning",
+      "Hand Gesture Recognition Systems",
+      "Human Pose and Action Recognition",
+      "Advanced Neural Network Applications",
+      "3D Shape Modeling and Analysis"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "HOnnotate: A Method for 3D Annotation of Hand and Object Poses",
+        "publication_year": 2020
+      },
+      {
+        "title": "Domain Transfer for 3D Pose Estimation from Color Images Without Manual Annotations",
+        "publication_year": 2019
+      }
+    ]
+  },
+  {
+    "full_name": "Christina Gsaxner",
+    "institutions": [
+      "Graz University of Technology",
+      "Essen University Hospital",
+      "Medical University of Graz",
+      "Computer Algorithms for Medicine",
+      "BioTechMed-Graz",
+      "Universitätsklinikum Aachen",
+      "Stiftung Universitätsmedizin Essen"
+    ],
+    "primary_institution": "Graz University of Technology",
+    "openalex_id": "https://openalex.org/A5035986375",
+    "research_topics": [
+      "Medical Image Segmentation Techniques",
+      "Anatomy and Medical Technology",
+      "Augmented Reality Applications",
+      "3D Shape Modeling and Analysis",
+      "Medical Imaging and Analysis"
+    ],
+    "keywords": [
+      "computer vision",
+      "machine learning",
+      "ai"
+    ],
+    "publications": [
+      {
+        "title": "Usability Study of Augmented Reality Visualization Modalities on Localization Accuracy in the Head and Neck: Randomized Crossover Trial",
+        "publication_year": 2026
+      },
+      {
+        "title": "Aortic Vessel Tree Segmentation for Cardiovascular Diseases Treatment: Status Quo",
+        "publication_year": 2025
+      }
+    ]
+  },
+  {
+    "full_name": "Michael R. Milligan",
+    "institutions": [
+      "National Laboratory of the Rockies",
+      "University College Dublin",
+      "Oak Ridge National Laboratory",
+      "United States Department of Energy",
+      "Office of Scientific and Technical Information",
+      "Pacific Northwest National Laboratory",
+      "Agence internationale de l'énergie",
+      "Office of Critical Minerals and Energy Innovation",
+      "Xcel Energy (United States)",
+      "National Technical Information Service",
+      "Office of Renewable Energy",
+      "VTT Technical Research Centre of Finland"
+    ],
+    "primary_institution": "National Laboratory of the Rockies",
+    "openalex_id": "https://openalex.org/A5110980527",
+    "research_topics": [
+      "Electric Power System Optimization",
+      "Power Systems and Renewable Energy",
+      "Integrated Energy Systems Optimization",
+      "Power System Reliability and Maintenance",
+      "Wind Energy Research and Development"
+    ],
+    "keywords": [
+      "renewable energy"
+    ],
+    "publications": [
+      {
+        "title": "Hydropower Flexibility for Power Systems with Variable Renewable Energy Sources",
+        "publication_year": 2019
+      },
+      {
+        "title": "Capacity Value Assessments of Wind Power",
+        "publication_year": 2019
+      }
+    ]
+  },
+  {
+    "full_name": "Howard M. Branz",
+    "institutions": [
+      "University of Colorado Boulder",
+      "University of Colorado System",
+      "University of North Carolina at Chapel Hill",
+      "National Laboratory of the Rockies",
+      "University of Denver",
+      "United States Department of Energy",
+      "JILA",
+      "Office of Scientific and Technical Information",
+      "Nankai University",
+      "University of Utah",
+      "Suniva (United States)",
+      "National Technical Information Service",
+      "Instituto de Engenharia de Sistemas e Computadores Microsistemas e Nanotecnologias",
+      "MIT Lincoln Laboratory",
+      "Massachusetts Institute of Technology",
+      "Metropolitan State University of Denver",
+      "Advanced Research Projects Agency - Energy"
+    ],
+    "primary_institution": "University of Colorado Boulder",
+    "openalex_id": "https://openalex.org/A5068349523",
+    "research_topics": [
+      "Silicon and Solar Cell Technologies",
+      "Thin-Film Transistor Technologies",
+      "Semiconductor materials and interfaces",
+      "Silicon Nanostructures and Photoluminescence",
+      "Semiconductor materials and devices"
+    ],
+    "keywords": [
+      "renewable energy"
+    ],
+    "publications": [
+      {
+        "title": "Nanomanufacturing of Nanophononic Devices: Ultra-high ZT Thermoelectrics for Efficient Conversion of Waste Heat",
+        "publication_year": 2024
+      },
+      {
+        "title": "Efficient black silicon photovoltaic devices with enhanced blue response",
+        "publication_year": 2022
+      }
+    ]
+  },
+  {
+    "full_name": "Andrew G. Norman",
+    "institutions": [
+      "National Laboratory of the Rockies",
+      "University of London",
+      "Colorado School of Mines",
+      "University of Colorado Boulder",
+      "University of Colorado System",
+      "University of Oxford",
+      "First Solar (United States)",
+      "Imperial College London"
+    ],
+    "primary_institution": "National Laboratory of the Rockies",
+    "openalex_id": "https://openalex.org/A5035752147",
+    "research_topics": [
+      "Semiconductor materials and interfaces",
+      "solar cell performance optimization",
+      "Semiconductor Quantum Structures and Devices",
+      "Silicon and Solar Cell Technologies",
+      "Advanced Semiconductor Detectors and Materials"
+    ],
+    "keywords": [
+      "renewable energy"
+    ],
+    "publications": [
+      {
+        "title": "Enhanced Structural Reversibility and Electrochemical Stability Via Fe 3+ /Fe 4+ Stabilization in a P3 ‐Type Layered Na 0.7 [Mn 0.5 Fe 0.4 Li 0.1] O 2 Cathode at High‐Voltages",
+        "publication_year": 2026
+      },
+      {
+        "title": "Microstructure and composition of passivating interfaces in silicon heterojunction solar modules weathered in different climates",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Bryan S. Palmintier",
+    "institutions": [
+      "National Laboratory of the Rockies",
+      "University College Dublin",
+      "United States Department of Energy",
+      "Lawrence Berkeley National Laboratory",
+      "Agence internationale de l'énergie",
+      "Santa Clara University",
+      "Solar Energy Technologies Office",
+      "Massachusetts Institute of Technology",
+      "VTT Technical Research Centre of Finland",
+      "Stanford University"
+    ],
+    "primary_institution": "National Laboratory of the Rockies",
+    "openalex_id": "https://openalex.org/A5056857205",
+    "research_topics": [
+      "Optimal Power Flow Distribution",
+      "Electric Power System Optimization",
+      "Integrated Energy Systems Optimization",
+      "Power System Optimization and Stability",
+      "Smart Grid Energy Management"
+    ],
+    "keywords": [
+      "renewable energy"
+    ],
+    "publications": [
+      {
+        "title": "Multidisciplinary design, analysis, and optimization (MDO) for co-designed transmission & distribution electric grid planning",
+        "publication_year": 2026
+      },
+      {
+        "title": "Plan It Together: Optimizing Across Generation, Transmission, Distribution, and Distributed Energy Resources",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Gunjit Bir",
+    "institutions": [
+      "National Laboratory of the Rockies",
+      "United States Department of Commerce",
+      "Office of Scientific and Technical Information",
+      "University of Maryland, College Park"
+    ],
+    "primary_institution": "National Laboratory of the Rockies",
+    "openalex_id": "https://openalex.org/A5052931952",
+    "research_topics": [
+      "Wind Energy Research and Development",
+      "Aeroelasticity and Vibration Control",
+      "Wind Turbine Control Systems",
+      "Composite Structure Analysis and Optimization",
+      "Wave and Wind Energy Systems"
+    ],
+    "keywords": [
+      "renewable energy"
+    ],
+    "publications": [
+      {
+        "title": "Full-scale modal wind turbine tests: comparing shaker excitation with wind excitation",
+        "publication_year": 2011
+      },
+      {
+        "title": "Structural Design of a Horizontal-Axis Tidal Current Turbine Composite Blade",
+        "publication_year": 2011
+      }
+    ]
+  },
+  {
+    "full_name": "G. Jiménez",
+    "institutions": [
+      "Universidad de Sevilla",
+      "Universitat de València",
+      "Universidad Politécnica de Cartagena"
+    ],
+    "primary_institution": "Universidad de Sevilla",
+    "openalex_id": "https://openalex.org/A5012722971",
+    "research_topics": [
+      "Advanced Memory and Neural Computing",
+      "Embedded Systems and FPGA Applications",
+      "Embedded Systems Design Techniques",
+      "Analog and Mixed-Signal Circuit Design",
+      "Embedded Systems and FPGA Design"
+    ],
+    "keywords": [
+      "robotics"
+    ],
+    "publications": [
+      {
+        "title": "DUMACAM: Distributed Neuromorphic Dual-Match Content-Addressable Memory based on a Hippocampal Model and Dopamine-Gated STDP",
+        "publication_year": 2026
+      },
+      {
+        "title": "A bio-inspired hardware implementation of an analog spike-based hippocampus memory model",
+        "publication_year": 2025
+      }
+    ]
+  },
+  {
+    "full_name": "Saeed Yahyanejad",
+    "institutions": [
+      "Joanneum Research",
+      "University of Oslo",
+      "Lakeside Labs",
+      "University of Klagenfurt"
+    ],
+    "primary_institution": "Joanneum Research",
+    "openalex_id": "https://openalex.org/A5072204305",
+    "research_topics": [
+      "Robot Manipulation and Learning",
+      "Distributed Control Multi-Agent Systems",
+      "Social Robot Interaction and HRI",
+      "UAV Applications and Optimization",
+      "3D Surveying and Cultural Heritage"
+    ],
+    "keywords": [
+      "robotics"
+    ],
+    "publications": [
+      {
+        "title": "Estimation of situation awareness score and performance using eye and head gaze for human-robot collaboration",
+        "publication_year": 2019
+      },
+      {
+        "title": "Two-Stage Transfer Learning for Heterogeneous Robot Detection and 3D Joint Position Estimation in a 2D Camera Image Using CNN",
+        "publication_year": 2019
+      }
+    ]
+  },
+  {
+    "full_name": "Rodolphe Gélin",
+    "institutions": [
+      "Renault (France)",
+      "Institut de Recherche Technologique SystemX",
+      "École Nationale Supérieure de Techniques Avancées",
+      "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+      "Laboratoire d'Intégration des Systèmes et des Technologies",
+      "CEA Paris-Saclay - Etablissement de Fontenay-aux-roses",
+      "Laboratoire d'Informatique pour la Mécanique et les Sciences de l'Ingénieur",
+      "SoftBank Robotics (France)",
+      "Institut d'Histoire Moderne et Contemporaine",
+      "École Nationale Supérieure de Techniques Avancées Paris"
+    ],
+    "primary_institution": "Renault (France)",
+    "openalex_id": "https://openalex.org/A5032290457",
+    "research_topics": [
+      "Ethics and Social Impacts of AI",
+      "Social Robot Interaction and HRI",
+      "Artificial Intelligence Applications",
+      "Robotics and Automated Systems",
+      "Cybernetics and Technology in Society"
+    ],
+    "keywords": [
+      "robotics"
+    ],
+    "publications": [
+      {
+        "title": "Teleoperation: applications in controlled areas",
+        "publication_year": 2026
+      },
+      {
+        "title": "Confiance.ai Program Software Engineering for a Trustworthy AI",
+        "publication_year": 2024
+      }
+    ]
+  },
+  {
+    "full_name": "Michael Zillich",
+    "institutions": [
+      "TU Wien",
+      "Austrian Research Institute for Artificial Intelligence",
+      "Universidad de Zaragoza",
+      "Instituto de Investigación en Ingeniería de Aragón",
+      "University of Birmingham",
+      "KTH Royal Institute of Technology"
+    ],
+    "primary_institution": "TU Wien",
+    "openalex_id": "https://openalex.org/A5033133747",
+    "research_topics": [
+      "Robot Manipulation and Learning",
+      "Advanced Vision and Imaging",
+      "Robotics and Sensor-Based Localization",
+      "Advanced Neural Network Applications",
+      "Advanced Image and Video Retrieval Techniques"
+    ],
+    "keywords": [
+      "robotics"
+    ],
+    "publications": [
+      {
+        "title": "Effect of active and passive protective soft skins on collision forces in human–robot collaboration",
+        "publication_year": 2022
+      },
+      {
+        "title": "Extension of the Action Verb Corpus (AVCext)",
+        "publication_year": 2021
+      }
+    ]
+  },
+  {
+    "full_name": "Michael W. Hofbaur",
+    "institutions": [
+      "University of Klagenfurt",
+      "Joanneum Research",
+      "Graz University of Technology",
+      "UMIT TIROL - Private University for Health Sciences and Health Technology",
+      "Massachusetts Institute of Technology",
+      "European Organization for Nuclear Research"
+    ],
+    "primary_institution": "University of Klagenfurt",
+    "openalex_id": "https://openalex.org/A5080612158",
+    "research_topics": [
+      "Robotic Mechanisms and Dynamics",
+      "Robot Manipulation and Learning",
+      "Fault Detection and Control Systems",
+      "Control Systems and Identification",
+      "Soft Robotics and Applications"
+    ],
+    "keywords": [
+      "robotics"
+    ],
+    "publications": [
+      {
+        "title": "Data - Using Auxiliary Mirrors for Improved Surface Coverage in Depth Scanning",
+        "publication_year": 2026
+      },
+      {
+        "title": "Using Auxiliary Mirrors for Improved Surface Coverage in Depth Scanning",
+        "publication_year": 2025
+      }
+    ]
+  },
+  {
+    "full_name": "Bernhard Dieber",
+    "institutions": [
+      "Joanneum Research",
+      "AIT Austrian Institute of Technology GmbH",
+      "Lakeside Labs",
+      "University of Klagenfurt"
+    ],
+    "primary_institution": "Joanneum Research",
+    "openalex_id": "https://openalex.org/A5039548261",
+    "research_topics": [
+      "Robotics and Automated Systems",
+      "Security and Verification in Computing",
+      "Energy Efficient Wireless Sensor Networks",
+      "Video Surveillance and Tracking Methods",
+      "Adversarial Robustness in Machine Learning"
+    ],
+    "keywords": [
+      "robotics"
+    ],
+    "publications": [
+      {
+        "title": "Lost in Translation? Converting RegExes for Log Parsing into Dynatrace Pattern Language",
+        "publication_year": 2025
+      },
+      {
+        "title": "Collaborative Model-Based Process Assessment for Trustworthy AI in Robotic Platforms",
+        "publication_year": 2021
+      }
+    ]
+  },
+  {
+    "full_name": "Wilfried Lepuschitz",
+    "institutions": [
+      "Practical Robotics Institute Austria",
+      "TU Wien",
+      "European Software Institute"
+    ],
+    "primary_institution": "Practical Robotics Institute Austria",
+    "openalex_id": "https://openalex.org/A5031663445",
+    "research_topics": [
+      "Flexible and Reconfigurable Manufacturing Systems",
+      "Educational Robotics and Engineering",
+      "Teaching and Learning Programming",
+      "Digital Transformation in Industry",
+      "Mechatronics Education and Applications"
+    ],
+    "keywords": [
+      "robotics"
+    ],
+    "publications": [
+      {
+        "title": "Agile Command Streaming Software Interface for Smooth Robotics Motion in Dynamically Changing Environments",
+        "publication_year": 2026
+      },
+      {
+        "title": "Future Engineers and Their Necessary Skills: A Study of Students’ Ideas and Solutions for a Sustainable Future World",
+        "publication_year": 2025
+      }
+    ]
+  },
+  {
+    "full_name": "Mathias Brandstötter",
+    "institutions": [
+      "FH Kärnten",
+      "Joanneum Research",
+      "Graz University of Technology",
+      "Austrian Society for Systems Engineering and Automation",
+      "UMIT TIROL - Private University for Health Sciences and Health Technology"
+    ],
+    "primary_institution": "FH Kärnten",
+    "openalex_id": "https://openalex.org/A5043933501",
+    "research_topics": [
+      "Robot Manipulation and Learning",
+      "Robotic Mechanisms and Dynamics",
+      "Soft Robotics and Applications",
+      "Robotics and Automated Systems",
+      "Prosthetics and Rehabilitation Robotics"
+    ],
+    "keywords": [
+      "robotics"
+    ],
+    "publications": [
+      {
+        "title": "Neural Network-Based Redundancy Resolution for Human-Inspired Motion Planning in Collaborative Robotics",
+        "publication_year": 2026
+      },
+      {
+        "title": "Multi-Objective Topology Optimization and PID-Controlled Grasping of Compliant Fingers for Parallel Robotic Grippers",
+        "publication_year": 2026
+      }
+    ]
+  },
+  {
+    "full_name": "Horst Pichler",
+    "institutions": [
+      "Joanneum Research",
+      "Siemens (Hungary)",
+      "Siemens (United States)",
+      "University of Klagenfurt"
+    ],
+    "primary_institution": "Joanneum Research",
+    "openalex_id": "https://openalex.org/A5077923563",
+    "research_topics": [
+      "Business Process Modeling and Analysis",
+      "Service-Oriented Architecture and Web Services",
+      "Model-Driven Software Engineering Techniques",
+      "Formal Methods in Verification",
+      "Scheduling and Optimization Algorithms"
+    ],
+    "keywords": [
+      "robotics"
+    ],
+    "publications": [
+      {
+        "title": "Towards Dynamic Obstacle Avoidance for Robot Manipulators with Deep Reinforcement Learning",
+        "publication_year": 2022
+      },
+      {
+        "title": "A proxemics game between festival visitors and an industrial robot",
+        "publication_year": 2021
+      }
+    ]
+  }
+]
